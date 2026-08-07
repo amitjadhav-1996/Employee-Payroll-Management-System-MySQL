@@ -5,7 +5,7 @@ Human Resource Management System using MySQL
           The project demonstrates strong SQL skills including database design, table relationships, data manipulation, query optimization, reporting, and automation through stored procedures, functions and views.
 
 2) Data Generation and Database Loading Process:
-    1.Generated realistic employee, department, and payroll datasets using Generative AI to replicate real-world       organizational data scenarios.
+    1.Generated realistic employee, department, and payroll datasets in csv format to replicate real-world       organizational data scenarios.
     2.Structured and prepared the generated data in CSV format with proper columns, relationships, and business attributes.
     3.Imported CSV files directly into MySQL tables using MySQL Workbench Table Data Import Wizard for efficient data loading.
     4.Verified data accuracy and consistency after import by validating primary keys, foreign keys, and relationships between Employees, Departments, and Payroll tables.
